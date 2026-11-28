@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Bestmail — Votre boîte mail</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">B</div><span>Bestmail</span></div>
+  <button class="compose" id="composeBtn">＋ Nouveau message</button>
+  <nav>
+    <button class="nav active" data-folder="inbox">▣ <span>Boîte de réception</span><b id="inboxCount">3</b></button>
+    <button class="nav" data-folder="starred">☆ <span>Favoris</span></button>
+    <button class="nav" data-folder="sent">↗ <span>Messages envoyés</span></button>
+    <button class="nav" data-folder="drafts">▤ <span>Brouillons</span></button>
+    <button class="nav" data-folder="trash">♲ <span>Corbeille</span></button>
+  </nav>
+  <div class="sidebar-bottom"><span class="avatar">Z</span><div><strong>Zack</strong><small>Compte de démonstration</small></div><span class="status"></span></div>
+</aside>
+<main class="main">
+<header><div><p class="eyebrow">ESPACE PERSONNEL</p><h1 id="pageTitle">Boîte de réception</h1></div><div class="header-actions"><span class="demo">MODE DÉMO</span><button class="icon-btn" title="Paramètres">⚙</button></div></header>
+<div class="toolbar"><label class="search">⌕ <input id="search" placeholder="Rechercher un message..."></label><button class="filter" id="refreshBtn">↻ Actualiser</button></div>
+<section class="welcome"><div><span class="eyebrow light">BIENVENUE SUR BESTMAIL</span><h2>Votre courrier, en toute simplicité.</h2><p>Une interface claire pour organiser vos messages.</p></div><div class="welcome-icon">✉</div></section>
+<section class="mail-panel"><div class="panel-head"><strong id="listTitle">Tous les messages</strong><span id="mailTotal">3 messages</span></div><div id="mailList" class="mail-list"></div></section>
+<footer>Bestmail · Projet en construction <span>Vos données de démonstration restent dans ce navigateur.</span></footer>
+</main>
+</div>
+<div class="modal hidden" id="composeModal"><form class="compose-card" id="composeForm"><div class="modal-head"><strong>Nouveau message</strong><button type="button" id="closeModal" class="icon-btn">×</button></div><label>À<input id="to" type="email" placeholder="adresse@exemple.com" required></label><label>Objet<input id="subject" placeholder="Objet du message" required></label><label>Message<textarea id="body" rows="7" placeholder="Écrivez votre message..." required></textarea></label><div class="modal-foot"><span>Démo : aucun courriel réel ne sera envoyé.</span><button class="send" type="submit">Envoyer ↗</button></div></form></div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
