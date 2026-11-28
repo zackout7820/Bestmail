@@ -1,23 +1,18 @@
 # Bestmail
 
-Projet de messagerie web en français.
+Site vitrine et maquette de messagerie en français.
 
-## Version actuelle
+## Fichiers
+- `index.html` : page d'accueil.
+- `home.css` : style de la page d'accueil.
+- `mail.html` : maquette de boîte mail.
+- `style.css` et `app.js` : interface de démonstration.
 
-Cette première version est une maquette webmail : boîte de réception, recherche, favoris, rédaction et dossier des messages envoyés. Les messages de démonstration et les messages rédigés sont conservés dans le navigateur.
+## État du projet
+La boîte mail actuelle est une démonstration locale : elle ne permet pas d'envoyer ou de recevoir de vrais courriels. Les données de démonstration sont stockées dans le navigateur.
 
-**Important :** ce n'est pas encore un vrai service de courrier électronique. Aucun message n'est réellement envoyé ou reçu. Il n'y a pas encore de comptes utilisateurs ni de serveur mail.
+## Pour un vrai service de courriel
+Il faut construire un backend sécurisé, une authentification, une base de données et connecter un serveur ou fournisseur de messagerie. Il faudra aussi un domaine configuré avec MX, SPF, DKIM et DMARC. GitHub Pages héberge le site web, mais ne fournit pas de serveur de messagerie. Les offres gratuites ont généralement des quotas et ne garantissent pas un service email illimité.
 
-## Publier gratuitement avec GitHub Pages
-
-1. Dans le dépôt, ouvre **Settings**.
-2. Dans le menu de gauche, ouvre **Pages**.
-3. Sous **Build and deployment**, choisis **Deploy from a branch**.
-4. Sélectionne la branche **main** et le dossier **/(root)**.
-5. Clique sur **Save** et attends la publication.
-
-Le site sera accessible à l'adresse indiquée par GitHub dans cette page Pages.
-
-## Pour créer un vrai service mail
-
-Il faudra ensuite ajouter un backend sécurisé, une base de données, une authentification, puis un service de messagerie avec domaine et DNS (MX, SPF, DKIM, DMARC). GitHub Pages n'héberge pas de serveur SMTP/IMAP.
+## Publication
+Le dépôt contient un workflow GitHub Actions pour publier le site sur GitHub Pages.
