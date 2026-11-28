@@ -1,33 +1,16 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>Bestmail — Votre boîte mail</title>
-<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827">
+<title>Bestmail — La messagerie qui va à l'essentiel</title><meta name="description" content="Découvrez Bestmail, votre futur espace de messagerie simple et clair.">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div class="app">
-<aside class="sidebar">
-  <div class="brand"><div class="logo">B</div><span>Bestmail</span></div>
-  <button class="compose" id="composeBtn">＋ Nouveau message</button>
-  <nav>
-    <button class="nav active" data-folder="inbox">▣ <span>Boîte de réception</span><b id="inboxCount">3</b></button>
-    <button class="nav" data-folder="starred">☆ <span>Favoris</span></button>
-    <button class="nav" data-folder="sent">↗ <span>Messages envoyés</span></button>
-    <button class="nav" data-folder="drafts">▤ <span>Brouillons</span></button>
-    <button class="nav" data-folder="trash">♲ <span>Corbeille</span></button>
-  </nav>
-  <div class="sidebar-bottom"><span class="avatar">Z</span><div><strong>Zack</strong><small>Compte de démonstration</small></div><span class="status"></span></div>
-</aside>
-<main class="main">
-<header><div><p class="eyebrow">ESPACE PERSONNEL</p><h1 id="pageTitle">Boîte de réception</h1></div><div class="header-actions"><span class="demo">MODE DÉMO</span><button class="icon-btn" title="Paramètres">⚙</button></div></header>
-<div class="toolbar"><label class="search">⌕ <input id="search" placeholder="Rechercher un message..."></label><button class="filter" id="refreshBtn">↻ Actualiser</button></div>
-<section class="welcome"><div><span class="eyebrow light">BIENVENUE SUR BESTMAIL</span><h2>Votre courrier, en toute simplicité.</h2><p>Une interface claire pour organiser vos messages.</p></div><div class="welcome-icon">✉</div></section>
-<section class="mail-panel"><div class="panel-head"><strong id="listTitle">Tous les messages</strong><span id="mailTotal">3 messages</span></div><div id="mailList" class="mail-list"></div></section>
-<footer>Bestmail · Projet en construction <span>Vos données de démonstration restent dans ce navigateur.</span></footer>
-</main>
-</div>
-<div class="modal hidden" id="composeModal"><form class="compose-card" id="composeForm"><div class="modal-head"><strong>Nouveau message</strong><button type="button" id="closeModal" class="icon-btn">×</button></div><label>À<input id="to" type="email" placeholder="adresse@exemple.com" required></label><label>Objet<input id="subject" placeholder="Objet du message" required></label><label>Message<textarea id="body" rows="7" placeholder="Écrivez votre message..." required></textarea></label><div class="modal-foot"><span>Démo : aucun courriel réel ne sera envoyé.</span><button class="send" type="submit">Envoyer ↗</button></div></form></div>
-<div id="toast" class="toast"></div>
-<script src="app.js"></script>
+<header class="top"><a class="brand" href="#"><span class="logo">B</span> Bestmail</a><nav><a href="#avantages">Avantages</a><a href="#projet">Le projet</a><a class="login" href="mail.html">Ouvrir la démo</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="pill"><i></i> UN PROJET EN CONSTRUCTION</span><h1>Vos messages.<br><em>En toute simplicité.</em></h1><p>Bestmail veut rendre la messagerie plus claire, plus agréable et facile à utiliser. Découvrez notre première interface.</p><div class="actions"><a class="primary" href="mail.html">Découvrir la messagerie <span>→</span></a><a class="secondary" href="#projet">En savoir plus</a></div><div class="note">Gratuit pour découvrir la maquette · Aucun abonnement à cette étape</div></div>
+<div class="preview"><div class="window"><div class="window-head"><div class="dots"><b></b><b></b><b></b></div><span>Bestmail · Boîte de réception</span><span>•••</span></div><div class="window-body"><aside><div class="mini-logo">B</div><div class="mini-item active">▣</div><div class="mini-item">☆</div><div class="mini-item">↗</div><div class="mini-item">▤</div></aside><div class="preview-mails"><div class="fake-search">⌕ Rechercher un message</div><div class="mail-title">Boîte de réception <small>3 messages</small></div><div class="fake-mail"><b class="bubble purple">B</b><div><strong>L'équipe Bestmail</strong><p>Bienvenue sur Bestmail !</p><small>Merci de découvrir notre projet...</small></div><time>Aujourd'hui</time></div><div class="fake-mail"><b class="bubble blue">Z</b><div><strong>Zack</strong><p>Mes idées pour Bestmail</p><small>Une messagerie simple, rapide...</small></div><time>Hier</time></div><div class="fake-mail"><b class="bubble peach">A</b><div><strong>Assistance</strong><p>Conseils pour commencer</p><small>Voici quelques conseils...</small></div><time>Lun.</time></div></div></div></div><div class="float-card"><span>✉</span><div><b>Une interface claire</b><small>Tout à sa place.</small></div></div></div></section>
+<section class="features" id="avantages"><div class="section-title"><span>POURQUOI BESTMAIL ?</span><h2>La simplicité avant tout.</h2><p>Une première base pensée pour rendre chaque action évidente.</p></div><div class="feature-grid"><article><b class="feature-icon">⌕</b><h3>Retrouvez vos messages</h3><p>Une recherche simple pour retrouver rapidement un message dans votre boîte.</p></article><article><b class="feature-icon">☆</b><h3>Gardez l'essentiel</h3><p>Ajoutez vos messages importants aux favoris pour les retrouver facilement.</p></article><article><b class="feature-icon">▣</b><h3>Une boîte organisée</h3><p>Une interface claire avec les dossiers essentiels et une rédaction facile.</p></article></div></section>
+<section class="project" id="projet"><div><span>LE PROJET BESTMAIL</span><h2>On construit la suite, étape par étape.</h2><p>Cette version est une démonstration de l'interface. Les fonctions de vrais comptes et l'envoi/réception de courriels nécessitent encore un serveur sécurisé et un service de messagerie.</p><a class="primary" href="mail.html">Essayer la démo <span>→</span></a></div><div class="project-mark">B<span>.</span></div></section>
+</main><footer><a class="brand" href="#"><span class="logo">B</span> Bestmail</a><span>© 2026 Bestmail · Projet indépendant en construction</span></footer>
 </body></html>
